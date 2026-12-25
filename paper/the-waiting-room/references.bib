@@ -1,0 +1,97 @@
+% urldate is the day the source was opened, supports is what it says that it is cited for.
+
+@misc{ghapprove,
+  author = {{GitHub Docs}},
+  title = {{Approving workflow runs from forks}},
+  year = {2026},
+  url = {https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks},
+  urldate = {2026-12-25},
+  supports = {Runs from a fork may need approval by a maintainer with write access; runs awaiting approval for more than 30 days expire and are marked as failed; before approving, look at the changes, above all in .github/workflows.}
+}
+
+@misc{ghsettings,
+  author = {{GitHub Docs}},
+  title = {{Managing GitHub Actions settings for a repository}},
+  year = {2026},
+  url = {https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository},
+  urldate = {2026-12-25},
+  supports = {By default all first-time contributors require approval; three policies (new to GitHub, first-time, all external contributors); one merged commit or pull request ends the hold under the first two; pull_request_target always runs; where to find the setting.}
+}
+
+@misc{ghevents,
+  author = {{GitHub Docs}},
+  title = {{Events that trigger workflows}},
+  year = {2026},
+  url = {https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows},
+  urldate = {2026-12-25},
+  supports = {Workflows do not run in forked repositories by default; Actions must be enabled in the Actions tab of the fork; secrets are not passed to runs from forks; pull_request_target should not build or run code of the pull request.}
+}
+
+@misc{ghblog2021,
+  author = {{GitHub}},
+  title = {{GitHub Actions update: Helping maintainers combat bad actors}},
+  year = {2021},
+  url = {https://github.blog/open-source/maintainers/github-actions-update-helping-maintainers-combat-bad-actors/},
+  urldate = {2026-12-25},
+  supports = {Introduced the approval for first-time contributors because pull requests from forks were used to run mining code; approval is for the current commit only, a new commit needs a new approval.}
+}
+
+@misc{ghchange2026,
+  author = {{GitHub Changelog}},
+  title = {{GitHub Actions holds potentially malicious workflows for approval}},
+  year = {2026},
+  url = {https://github.blog/changelog/2026-07-28-github-actions-holds-unproven-workflows-for-approval},
+  urldate = {2026-12-25},
+  supports = {July 2026: runs identified as potentially malicious are held until a collaborator with write access approves; applied automatically to public repositories.}
+}
+
+@misc{hasan2023first,
+  author = {Hasan, Kazi Amit and Macedo, Marcos and Tian, Yuan and Adams, Bram and Ding, Steven},
+  title = {{Understanding the Time to First Response In GitHub Pull Requests}},
+  year = {2023},
+  eprint = {2304.08426},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2304.08426},
+  urldate = {2026-12-25},
+  supports = {111,094 closed pull requests of ten projects; bots often give the first response; in all ten projects newcomers who got a first human response within one day were more likely to contribute again (Table VIII).}
+}
+
+@misc{khatoonabadi2023latency,
+  author = {Khatoonabadi, SayedHassan and Abdellatif, Ahmad and Costa, Diego Elias and Shihab, Emad},
+  title = {{Predicting the First Response Latency of Maintainers and Contributors in Pull Requests}},
+  year = {2023},
+  eprint = {2311.07786},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2311.07786},
+  urldate = {2026-12-25},
+  supports = {Predicts the first response latency of maintainers and contributors in 20 projects from 21 features (abstract).}
+}
+
+@article{assavakamhaenghan2023first,
+  author = {Assavakamhaenghan, Noppadol and Wattanakriengkrai, Supatsara and Shimada, Naomichi and Kula, Raula Gaikovina and Ishio, Takashi and Matsumoto, Kenichi},
+  title = {{Does the first response matter for future contributions? A study of first contributions}},
+  journal = {Empirical Software Engineering},
+  year = {2023},
+  volume = {28},
+  doi = {10.1007/s10664-023-10299-7},
+  urldate = {2026-12-25},
+  supports = {2,765,917 first contributions with 642,841 first responses; interactions are positively correlated with a future contribution (abstract, read in the arXiv version 2104.02933).}
+}
+
+@misc{kep2290,
+  author = {{Kubernetes Contributors}},
+  title = {{KEP-2290: New label for trusted PR identification}},
+  year = {2018},
+  url = {https://www.kubernetes.dev/resources/keps/2290/},
+  urldate = {2026-12-25},
+  supports = {Kubernetes marks a pull request of a non-member with a label needs-ok-to-test until a member says /ok-to-test; tests start when the pull request becomes trusted.}
+}
+
+@misc{achiya2026gate,
+  author = {{Achiya Automation}},
+  title = {{Your branch protection is quietly turning away first-time contributors}},
+  year = {2026},
+  url = {https://dev.to/achiya-automation/your-branch-protection-is-quietly-turning-away-first-time-contributors-48if},
+  urldate = {2026-12-25},
+  supports = {A maintainer describes that held runs do not notify him and that the newcomer is not told what they wait for; advises to say it in CONTRIBUTING.md and to watch the Actions tab.}
+}

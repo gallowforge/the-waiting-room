@@ -1,0 +1,9 @@
+# made by the commands of the README
+/raw/
+__pycache__/
+*.pyc
+.pytest_cache/
+paper-kit/.venv/
+paper-kit/.tools/
+paper-kit/.work/
+paper-kit/out/

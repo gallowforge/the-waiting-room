@@ -1,0 +1,106 @@
+{
+ "frame": 46520,
+ "drawn": 800,
+ "cap": 10,
+ "drawn repositories with a newcomer's pull request": 445,
+ "runs": 14323,
+ "runs started again": 3111,
+ "runs started again, never held": 17,
+ "started after day 30": 14,
+ "started with a newer push that was not held": 20,
+ "newcomers' pull requests": {
+  "commit not known": 5,
+  "had a commit": 127,
+  "held": 1096,
+  "late": 2,
+  "no-runs": 439,
+  "not-held": 339,
+  "unclear": 10
+ },
+ "first push cannot be read, a later one was held": 5,
+ "no_runs": {
+  "fork gone / all": 110,
+  "fork gone / none": 11,
+  "fork there / all": 1633,
+  "fork there / none": 153,
+  "newer half / all": 906,
+  "newer half / none": 71,
+  "older half / all": 837,
+  "older half / none": 93
+ },
+ "before release": {
+  "held of those with checks": {
+   "v": 0.7637630662020906,
+   "lo": 0.7062457103637612,
+   "hi": 0.8171509567682494,
+   "n": 1435
+  },
+  "weighted": {
+   "v": 0.6420399962248077,
+   "lo": 0.5603275139883092,
+   "hi": 0.7191155388484702,
+   "n": 1096
+  },
+  "one per account": {
+   "v": 0.6064593301435407,
+   "lo": 0.5476190476190477,
+   "hi": 0.6600741656365884,
+   "n": 836
+  },
+  "forks that still exist": {
+   "v": 0.6140350877192983,
+   "lo": 0.5577651515151515,
+   "hi": 0.6683266932270916,
+   "n": 1026
+  },
+  "without drafts": {
+   "v": 0.6064333017975402,
+   "lo": 0.5510983763132761,
+   "hi": 0.6618834080717488,
+   "n": 1057
+  },
+  "with first pushes that cannot be read": {
+   "v": 0.6130790190735694,
+   "lo": 0.5566202090592335,
+   "hi": 0.664804469273743,
+   "n": 1101
+  }
+ },
+ "drawn repositories with at least so many newcomers' pull requests": {
+  "1,000 to 4,999 / 1": 202,
+  "1,000 to 4,999 / 10": 34,
+  "1,000 to 4,999 / 2": 159,
+  "1,000 to 4,999 / 3": 117,
+  "1,000 to 4,999 / 4": 92,
+  "1,000 to 4,999 / 5": 80,
+  "1,000 to 4,999 / 6": 68,
+  "1,000 to 4,999 / 7": 58,
+  "1,000 to 4,999 / 8": 50,
+  "1,000 to 4,999 / 9": 41,
+  "5,000 and more / 1": 97,
+  "5,000 and more / 10": 44,
+  "5,000 and more / 2": 85,
+  "5,000 and more / 3": 77,
+  "5,000 and more / 4": 67,
+  "5,000 and more / 5": 64,
+  "5,000 and more / 6": 58,
+  "5,000 and more / 7": 56,
+  "5,000 and more / 8": 51,
+  "5,000 and more / 9": 46,
+  "500 to 999 / 1": 146,
+  "500 to 999 / 10": 10,
+  "500 to 999 / 2": 97,
+  "500 to 999 / 3": 67,
+  "500 to 999 / 4": 51,
+  "500 to 999 / 5": 37,
+  "500 to 999 / 6": 22,
+  "500 to 999 / 7": 17,
+  "500 to 999 / 8": 14,
+  "500 to 999 / 9": 11
+ },
+ "recognisable": {
+  "fewest drawn repositories that fit one by its counts": 10,
+  "repositories told by the pages of their pull requests": 32,
+  "repositories": 274
+ }
+}

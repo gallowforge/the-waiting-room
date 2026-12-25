@@ -1,0 +1,116 @@
+{
+ "x": {
+  "min": 0,
+  "max": 100,
+  "ticks": [
+   0,
+   25,
+   50,
+   75,
+   100
+  ],
+  "label": "share not started within 30 days",
+  "unit": "%"
+ },
+ "value": {
+  "dp": 0,
+  "unit": "%"
+ },
+ "n_label": "held pull requests",
+ "rows": [
+  {
+   "group": "Other ways to count"
+  },
+  {
+   "label": "Counted as in the plan",
+   "v": 61.58759124,
+   "lo": 56.24375624,
+   "hi": 66.9535284,
+   "n": 1096,
+   "s": 1
+  },
+  {
+   "label": "Each repository counts the same",
+   "v": 59.88442822,
+   "lo": 55.9659143,
+   "hi": 63.75614135,
+   "n": 1096,
+   "s": 1
+  },
+  {
+   "label": "Weighted by what each stands for",
+   "v": 64.20399962,
+   "lo": 56.0327514,
+   "hi": 71.91155388,
+   "n": 1096,
+   "s": 1
+  },
+  {
+   "label": "One per account",
+   "v": 60.64593301,
+   "lo": 54.76190476,
+   "hi": 66.00741656,
+   "n": 836,
+   "s": 1
+  },
+  {
+   "label": "Forks that still exist",
+   "v": 61.40350877,
+   "lo": 55.77651515,
+   "hi": 66.83266932,
+   "n": 1026,
+   "s": 1
+  },
+  {
+   "label": "Without drafts",
+   "v": 60.64333018,
+   "lo": 55.10983763,
+   "hi": 66.18834081,
+   "n": 1057,
+   "s": 1
+  },
+  {
+   "label": "Later pushes count too *",
+   "v": 61.30790191,
+   "lo": 55.66202091,
+   "hi": 66.48044693,
+   "n": 1101,
+   "s": 1
+  },
+  {
+   "label": "Not ended within a day *",
+   "v": 56.19146722,
+   "lo": 50.10706638,
+   "hi": 62.10762332,
+   "n": 961,
+   "s": 1
+  },
+  {
+   "group": "By stars of the repository"
+  },
+  {
+   "label": "500 to 999",
+   "v": 63.87665198,
+   "lo": 54.73251029,
+   "hi": 72.19730942,
+   "n": 227,
+   "s": 2
+  },
+  {
+   "label": "1,000 to 4,999",
+   "v": 57.96545106,
+   "lo": 49.54296161,
+   "hi": 66.2,
+   "n": 521,
+   "s": 2
+  },
+  {
+   "label": "5,000 and more",
+   "v": 65.51724138,
+   "lo": 55.89041096,
+   "hi": 75.30487805,
+   "n": 348,
+   "s": 2
+  }
+ ]
+}

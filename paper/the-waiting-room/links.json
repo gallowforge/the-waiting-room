@@ -1,0 +1,67 @@
+{
+ "https://github.blog/open-source/maintainers/github-actions-update-helping-maintainers-combat-bad-actors/": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://dev.to/achiya-automation/your-branch-protection-is-quietly-turning-away-first-time-contributors-48if": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://arxiv.org/abs/2108.09946": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://arxiv.org/abs/2304.08426": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://arxiv.org/abs/2311.07786": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://doi.org/10.1007/s10664-023-10299-7": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "the DOI resolves"
+ },
+ "https://arxiv.org/abs/2003.11772": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://arxiv.org/abs/2604.17662": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://www.kubernetes.dev/resources/keps/2290/": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ },
+ "https://github.blog/changelog/2026-07-28-github-actions-holds-unproven-workflows-for-approval": {
+  "state": "ok",
+  "checked": "2026-12-25",
+  "why": "HTTP 200"
+ }
+}

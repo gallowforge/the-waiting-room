@@ -1,0 +1,712 @@
+{
+ "values": {
+  "again": {
+   "v": 0.8112745098,
+   "dp": 0,
+   "unit": "pct",
+   "says": "pushes after the first start that were held again",
+   "lo": 0.7114228457,
+   "hi": 0.90625,
+   "k": 331,
+   "n": 408
+  },
+  "again.pulls": {
+   "v": 185,
+   "dp": 0,
+   "unit": "",
+   "says": "pull requests with a push after the first start"
+  },
+  "alt.counted": {
+   "v": 0.6158759124,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days: Counted as in the plan",
+   "lo": 0.5624375624,
+   "hi": 0.669535284,
+   "n": 1096
+  },
+  "alt.each": {
+   "v": 0.5988442822,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days: Each repository counts the same",
+   "lo": 0.559659143,
+   "hi": 0.6375614135,
+   "n": 1096
+  },
+  "alt.forks": {
+   "v": 0.6140350877,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days: Forks that still exist",
+   "lo": 0.5577651515,
+   "hi": 0.6683266932,
+   "n": 1026
+  },
+  "alt.high": {
+   "v": 0.6551724138,
+   "dp": 0,
+   "unit": "pct",
+   "says": "highest estimate of all other choices"
+  },
+  "alt.later": {
+   "v": 0.6130790191,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days: Later pushes count too *",
+   "lo": 0.5566202091,
+   "hi": 0.6648044693,
+   "n": 1101
+  },
+  "alt.low": {
+   "v": 0.5619146722,
+   "dp": 0,
+   "unit": "pct",
+   "says": "lowest estimate of all other choices"
+  },
+  "alt.min": {
+   "v": 0.4954296161,
+   "dp": 0,
+   "unit": "pct",
+   "says": "lowest interval end of all other choices"
+  },
+  "alt.not": {
+   "v": 0.5619146722,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days: Not ended within a day *",
+   "lo": 0.5010706638,
+   "hi": 0.6210762332,
+   "n": 961
+  },
+  "alt.one": {
+   "v": 0.6064593301,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days: One per account",
+   "lo": 0.5476190476,
+   "hi": 0.6600741656,
+   "n": 836
+  },
+  "alt.weighted": {
+   "v": 0.6420399962,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days: Weighted by what each stands for",
+   "lo": 0.560327514,
+   "hi": 0.7191155388,
+   "n": 1096
+  },
+  "alt.without": {
+   "v": 0.6064333018,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days: Without drafts",
+   "lo": 0.5510983763,
+   "hi": 0.6618834081,
+   "n": 1057
+  },
+  "by1": {
+   "v": 0.1952554745,
+   "dp": 0,
+   "unit": "pct",
+   "says": "held pull requests whose checks were started within 1 days",
+   "lo": 0.1579439252,
+   "hi": 0.2366148532,
+   "k": 214,
+   "n": 1096
+  },
+  "by14": {
+   "v": 0.3467153285,
+   "dp": 0,
+   "unit": "pct",
+   "says": "held pull requests whose checks were started within 14 days",
+   "lo": 0.2947173309,
+   "hi": 0.3989314337,
+   "k": 380,
+   "n": 1096
+  },
+  "by3": {
+   "v": 0.2746350365,
+   "dp": 0,
+   "unit": "pct",
+   "says": "held pull requests whose checks were started within 3 days",
+   "lo": 0.2295229523,
+   "hi": 0.3222003929,
+   "k": 301,
+   "n": 1096
+  },
+  "by7": {
+   "v": 0.3120437956,
+   "dp": 0,
+   "unit": "pct",
+   "says": "held pull requests whose checks were started within 7 days",
+   "lo": 0.2633079848,
+   "hi": 0.3634651601,
+   "k": 342,
+   "n": 1096
+  },
+  "checks": {
+   "v": 6.5,
+   "dp": 1,
+   "unit": "",
+   "says": "median minutes from the start of the checks to their end",
+   "lo": 4.5,
+   "hi": 8.7
+  },
+  "checks.n": {
+   "v": 419,
+   "dp": 0,
+   "unit": "",
+   "says": "started pull requests with a known length of checks"
+  },
+  "closed": {
+   "v": 0.2244525547,
+   "dp": 0,
+   "unit": "pct",
+   "says": "held pull requests that were closed first",
+   "lo": 0.1803607214,
+   "hi": 0.2695951766,
+   "k": 246,
+   "n": 1096
+  },
+  "closed.author": {
+   "v": 0.3048780488,
+   "dp": 0,
+   "unit": "pct",
+   "says": "closed while held, by the author",
+   "k": 75,
+   "n": 246
+  },
+  "closed.bot": {
+   "v": 10,
+   "dp": 0,
+   "unit": "",
+   "says": "closed while held, by a program"
+  },
+  "closed.person": {
+   "v": 0.6544715447,
+   "dp": 0,
+   "unit": "pct",
+   "says": "closed while held, by another person",
+   "k": 161,
+   "n": 246
+  },
+  "ended": {
+   "v": 0.295620438,
+   "dp": 0,
+   "unit": "pct",
+   "says": "held pull requests that were closed or merged first",
+   "lo": 0.2471416007,
+   "hi": 0.3476635514,
+   "k": 324,
+   "n": 1096
+  },
+  "gate": {
+   "v": 0.7637630662,
+   "dp": 0,
+   "unit": "pct",
+   "says": "share of newcomers' pull requests with checks whose checks were held",
+   "lo": 0.7062457104,
+   "hi": 0.8171509568,
+   "k": 1096,
+   "n": 1435
+  },
+  "hidden.fork_gone": {
+   "v": 0.1,
+   "dp": 0,
+   "unit": "pct",
+   "says": "pull requests without any run, fork gone",
+   "k": 11,
+   "n": 110
+  },
+  "hidden.fork_there": {
+   "v": 0.09369259032,
+   "dp": 0,
+   "unit": "pct",
+   "says": "pull requests without any run, fork there",
+   "k": 153,
+   "n": 1633
+  },
+  "hidden.newer_half": {
+   "v": 0.07836644592,
+   "dp": 0,
+   "unit": "pct",
+   "says": "pull requests without any run, newer half",
+   "k": 71,
+   "n": 906
+  },
+  "hidden.older_half": {
+   "v": 0.1111111111,
+   "dp": 0,
+   "unit": "pct",
+   "says": "pull requests without any run, older half",
+   "k": 93,
+   "n": 837
+  },
+  "late1": {
+   "v": 0.2771084337,
+   "dp": 0,
+   "unit": "pct",
+   "says": "started by day 30, of those still held and open after one day",
+   "lo": 0.2222222222,
+   "hi": 0.3333333333,
+   "k": 207,
+   "n": 747
+  },
+  "late7": {
+   "v": 0.1558185404,
+   "dp": 0,
+   "unit": "pct",
+   "says": "started by day 30, of those still held and open after 7 days",
+   "lo": 0.1060903733,
+   "hi": 0.2107279693,
+   "k": 79,
+   "n": 507
+  },
+  "later": {
+   "v": 14,
+   "dp": 0,
+   "unit": "",
+   "says": "held for 30 days and started afterwards"
+  },
+  "loo.hi": {
+   "v": 0.6215469613,
+   "dp": 1,
+   "unit": "pct",
+   "says": "highest share without one repository"
+  },
+  "loo.lo": {
+   "v": 0.6123388582,
+   "dp": 1,
+   "unit": "pct",
+   "says": "lowest share without one repository"
+  },
+  "merged": {
+   "v": 0.07116788321,
+   "dp": 0,
+   "unit": "pct",
+   "says": "held pull requests that were merged first",
+   "lo": 0.04957264957,
+   "hi": 0.09553023663,
+   "k": 78,
+   "n": 1096
+  },
+  "merged.of": {
+   "v": 0.1563126253,
+   "dp": 0,
+   "unit": "pct",
+   "says": "merged unchecked among those started or merged",
+   "lo": 0.1098696462,
+   "hi": 0.2099322799,
+   "k": 78,
+   "n": 499
+  },
+  "most": {
+   "v": 10,
+   "dp": 0,
+   "unit": "",
+   "says": "most held pull requests of one repository"
+  },
+  "n.active": {
+   "v": 445,
+   "dp": 0,
+   "unit": "",
+   "says": "drawn repositories with a newcomer's pull request"
+  },
+  "n.again": {
+   "v": 17,
+   "dp": 0,
+   "unit": "",
+   "says": "runs started a second time that were never held"
+  },
+  "n.commit": {
+   "v": 127,
+   "dp": 0,
+   "unit": "",
+   "says": "held pull requests of authors who had a commit before"
+  },
+  "n.drawn": {
+   "v": 800,
+   "dp": 0,
+   "unit": "",
+   "says": "repositories drawn"
+  },
+  "n.frame": {
+   "v": 46520,
+   "dp": 0,
+   "unit": "",
+   "says": "repositories in the frame"
+  },
+  "n.held": {
+   "v": 1096,
+   "dp": 0,
+   "unit": "",
+   "says": "held pull requests by newcomers"
+  },
+  "n.late": {
+   "v": 2,
+   "dp": 0,
+   "unit": "",
+   "says": "pull requests first held less than 30 days ago"
+  },
+  "n.laterpush": {
+   "v": 5,
+   "dp": 0,
+   "unit": "",
+   "says": "newcomers' pull requests whose first push cannot be read and a later one was held"
+  },
+  "n.none": {
+   "v": 439,
+   "dp": 0,
+   "unit": "",
+   "says": "newcomers' pull requests without any run of a pull-request workflow"
+  },
+  "n.not": {
+   "v": 339,
+   "dp": 0,
+   "unit": "",
+   "says": "newcomers' pull requests whose checks ran at once"
+  },
+  "n.repos": {
+   "v": 274,
+   "dp": 0,
+   "unit": "",
+   "says": "repositories with a held pull request"
+  },
+  "n.runs": {
+   "v": 14323,
+   "dp": 0,
+   "unit": "",
+   "says": "workflow runs read"
+  },
+  "n.taken": {
+   "v": 2018,
+   "dp": 0,
+   "unit": "",
+   "says": "newcomers' pull requests looked at"
+  },
+  "n.unclear": {
+   "v": 10,
+   "dp": 0,
+   "unit": "",
+   "says": "pull requests whose first state cannot be read"
+  },
+  "n.unknown": {
+   "v": 5,
+   "dp": 0,
+   "unit": "",
+   "says": "held pull requests whose author's earlier commits GitHub could not search"
+  },
+  "never": {
+   "v": 0.6158759124,
+   "dp": 0,
+   "unit": "pct",
+   "says": "held pull requests whose checks were not started within 30 days",
+   "lo": 0.5624375624,
+   "hi": 0.669535284,
+   "k": 675,
+   "n": 1096
+  },
+  "nobody": {
+   "v": 0.3202554745,
+   "dp": 0,
+   "unit": "pct",
+   "says": "held pull requests for which nothing came in 30 days",
+   "lo": 0.2704995287,
+   "hi": 0.3731343284,
+   "k": 351,
+   "n": 1096
+  },
+  "one.hi": {
+   "v": 0.6167883212,
+   "dp": 0,
+   "unit": "pct",
+   "says": "highest of ten draws of one pull request per repository"
+  },
+  "one.lo": {
+   "v": 0.5620437956,
+   "dp": 0,
+   "unit": "pct",
+   "says": "lowest of ten draws of one pull request per repository"
+  },
+  "p1.held": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "1 when the prediction held"
+  },
+  "p1.wrong": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "1 when the prediction was wrong"
+  },
+  "p2.held": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "1 when the prediction held"
+  },
+  "p2.wrong": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "1 when the prediction was wrong"
+  },
+  "p3.held": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "1 when the prediction held"
+  },
+  "p3.wrong": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "1 when the prediction was wrong"
+  },
+  "p4.held": {
+   "v": 1,
+   "dp": 0,
+   "unit": "",
+   "says": "1 when the prediction held"
+  },
+  "p4.wrong": {
+   "v": 0,
+   "dp": 0,
+   "unit": "",
+   "says": "1 when the prediction was wrong"
+  },
+  "quick": {
+   "v": 135,
+   "dp": 0,
+   "unit": "",
+   "says": "held pull requests closed or merged within a day"
+  },
+  "ratio": {
+   "v": 210.4615385,
+   "dp": 0,
+   "unit": "",
+   "says": "median wait divided by median length of the checks",
+   "lo": 115.1348108,
+   "hi": 388.1622857
+  },
+  "ratio.each": {
+   "v": 135.0,
+   "dp": 0,
+   "unit": "",
+   "says": "median over started pull requests of their own wait divided by the length of their own checks",
+   "lo": 83.56356923,
+   "hi": 252.8451429
+  },
+  "repo.all": {
+   "v": 0.4416058394,
+   "dp": 0,
+   "unit": "pct",
+   "says": "repositories in which none of the held pull requests was started",
+   "k": 121,
+   "n": 274
+  },
+  "repo.none": {
+   "v": 0.2518248175,
+   "dp": 0,
+   "unit": "pct",
+   "says": "repositories in which every held pull request was started",
+   "k": 69,
+   "n": 274
+  },
+  "repo.single": {
+   "v": 44,
+   "dp": 0,
+   "unit": "",
+   "says": "repositories with one held pull request, which was not started"
+  },
+  "seen": {
+   "v": 0.3866666667,
+   "dp": 0,
+   "unit": "pct",
+   "says": "of those not started, a person other than the author had written before the end",
+   "lo": 0.3276661515,
+   "hi": 0.4458398744,
+   "k": 261,
+   "n": 675
+  },
+  "seen.closed": {
+   "v": 0.6219512195,
+   "dp": 0,
+   "unit": "pct",
+   "says": "of those that ended as closed, another person had written before the end",
+   "lo": 0.5371428571,
+   "hi": 0.7,
+   "k": 153,
+   "n": 246
+  },
+  "seen.merged": {
+   "v": 0.6282051282,
+   "dp": 0,
+   "unit": "pct",
+   "says": "of those that ended as merged, another person had written before the end",
+   "lo": 0.4696969697,
+   "hi": 0.7717391304,
+   "k": 49,
+   "n": 78
+  },
+  "seen.nobody": {
+   "v": 0.1680911681,
+   "dp": 0,
+   "unit": "pct",
+   "says": "of those that ended as nobody, another person had written before the end",
+   "lo": 0.1272189349,
+   "hi": 0.2117647059,
+   "k": 59,
+   "n": 351
+  },
+  "slow": {
+   "v": 0.5619146722,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days, without those closed or merged within a day",
+   "lo": 0.5010706638,
+   "hi": 0.6210762332,
+   "k": 540,
+   "n": 961
+  },
+  "stars.1000": {
+   "v": 0.5796545106,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days, repositories with 1,000 to 4,999 stars",
+   "lo": 0.4954296161,
+   "hi": 0.662,
+   "n": 521
+  },
+  "stars.500": {
+   "v": 0.6387665198,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days, repositories with 500 to 999 stars",
+   "lo": 0.5473251029,
+   "hi": 0.7219730942,
+   "n": 227
+  },
+  "stars.5000": {
+   "v": 0.6551724138,
+   "dp": 0,
+   "unit": "pct",
+   "says": "not started within 30 days, repositories with 5,000 and more stars",
+   "lo": 0.5589041096,
+   "hi": 0.7530487805,
+   "n": 348
+  },
+  "started": {
+   "v": 0.3841240876,
+   "dp": 0,
+   "unit": "pct",
+   "says": "held pull requests whose checks were started within 30 days",
+   "lo": 0.3305785124,
+   "hi": 0.4377358491,
+   "k": 421,
+   "n": 1096
+  },
+  "through": {
+   "v": 20,
+   "dp": 0,
+   "unit": "",
+   "says": "starts that came with a newer push that was not held"
+  },
+  "told": {
+   "v": 32,
+   "dp": 0,
+   "unit": "",
+   "says": "released repositories that public pages of pull requests alone would tell"
+  },
+  "told.counts": {
+   "v": 10,
+   "dp": 0,
+   "unit": "",
+   "says": "fewest drawn repositories that fit a released one by its counts"
+  },
+  "trial.missing": {
+   "v": 3,
+   "dp": 0,
+   "unit": "",
+   "says": "trial of the script held: of these missing from that list"
+  },
+  "trial.no": {
+   "v": 32,
+   "dp": 0,
+   "unit": "",
+   "says": "trial of the script held: right, not listed"
+  },
+  "trial.projects": {
+   "v": 11,
+   "dp": 0,
+   "unit": "",
+   "says": "trial of the script held: projects"
+  },
+  "trial.waiting": {
+   "v": 259,
+   "dp": 0,
+   "unit": "",
+   "says": "trial of the script held: waiting pull requests there"
+  },
+  "trial.yes": {
+   "v": 23,
+   "dp": 0,
+   "unit": "",
+   "says": "trial of the script held: right"
+  },
+  "v.first": {
+   "v": 40,
+   "dp": 0,
+   "unit": "",
+   "says": "check of the records by hand of a program: first attempts",
+   "k": 40,
+   "n": 40
+  },
+  "v.jobs": {
+   "v": 40,
+   "dp": 0,
+   "unit": "",
+   "says": "check of the records by hand of a program: no jobs",
+   "k": 40,
+   "n": 40
+  },
+  "v.length": {
+   "v": 1.23,
+   "dp": 1,
+   "unit": "",
+   "says": "largest difference of the length of the checks, in minutes",
+   "n": 35
+  },
+  "wait.d": {
+   "v": 0.95,
+   "dp": 1,
+   "unit": "",
+   "says": "median days from the hold to the start, where checks were started",
+   "lo": 0.57083,
+   "hi": 1.35
+  },
+  "wait.h": {
+   "v": 22.8,
+   "dp": 0,
+   "unit": "",
+   "says": "median hours from the hold to the start, where checks were started",
+   "lo": 13.69992,
+   "hi": 32.4
+  },
+  "wait.q1": {
+   "v": 4.29996,
+   "dp": 1,
+   "unit": "",
+   "says": "lower quartile of the wait in hours"
+  },
+  "wait.q3": {
+   "v": 3.833335,
+   "dp": 1,
+   "unit": "",
+   "says": "upper quartile of the wait in days"
+  }
+ }
+}

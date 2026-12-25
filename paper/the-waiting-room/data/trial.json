@@ -1,0 +1,13 @@
+{
+ "what": "the script held, tried on 25 December 2026 against the pages of GitHub, read only; the projects are not named",
+ "projects": 11,
+ "waiting pull requests listed": 323,
+ "listed ones compared with their pages": 23,
+ "right": 23,
+ "open ones not listed compared with their pages": 32,
+ "right, not listed": 32,
+ "longest run in seconds": 15.1,
+ "GitHub's list of held runs, projects with fewer than 1,000 of them": 10,
+ "waiting pull requests there": 259,
+ "of these missing from that list": 3
+}

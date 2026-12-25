@@ -1,0 +1,31 @@
+title = "The waiting room"
+short = "The waiting room"
+author = "Ali Husain"
+home = "https://gallowforge.dev/"
+role = "Software engineer and product designer"
+foot = "Ali Husain · Gallowforge"
+date = 2026-12-25
+status = "Preprint, not peer reviewed"
+series = "Measurement papers"
+lede = "Of {{n.held}} pull requests by newcomers whose checks were held for a maintainer, {{started}} had them started within 30 days, half of those within {{wait.h}} hours. {{nobody}} stayed open and unstarted for all 30 days, and {{ended}} were closed or merged first. The checks take {{checks}} minutes."
+lede_holds = "never.lo > 0.5 and wait.h.lo > 1 and checks.hi < 60"
+keywords = ["pull requests", "newcomers", "continuous integration", "GitHub Actions", "approval", "waiting time"]
+causal_design = false
+labels_by_model = false
+max_pages = 6
+
+[opening]
+figure = "waiting"
+number = "started"
+
+[print]
+figure_on_page_one = true
+sentences = "whole"
+
+[abstract]
+min_words = 120
+max_words = 250
+
+[analysis]
+script = "analysis.py"
+inputs = ["estimate.py", "data/pulls.csv", "data/ends.csv", "data/counts.json", "data/validation.json", "data/trial.json"]

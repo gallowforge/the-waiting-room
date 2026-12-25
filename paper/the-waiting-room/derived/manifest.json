@@ -1,0 +1,16 @@
+{
+ "inputs": {
+  "analysis.py": "ae9b166413eb5a4df63a2d253c61f5c17373dc541848dd54d7d3268c498ee926",
+  "data/counts.json": "8872cad21b501fcdb982f20e059582d18efbc6a166682c51e3a5f33d5f69e4eb",
+  "data/ends.csv": "46f705be54152ad9a05193121c4fe8e4bf78e3faf7762dc207e01fc63fa4d70e",
+  "data/pulls.csv": "aa8a63c42c00220de7ee2039551c7a20299e5b40f2f756bfdfad623068085a98",
+  "data/trial.json": "0793f1342c7ced9ba5c3fb5d5a25f8e2beaa35647d3787c47b287a54658adb4b",
+  "data/validation.json": "4bcf3da772887b953f1d881d5e8dd959040bcffcfe7ab22ed4401c9d9e13bedf",
+  "estimate.py": "68ad479d346e628fbe225cc52547a53799276965cc10ebf5e7d02b4313340575"
+ },
+ "outputs": {
+  "derived/choices.json": "700b4e8ef5f966dd1e6caf9c85e9850c29559dbd3fd30fed9405054c95edf992",
+  "derived/results.json": "be7e92c825cc5de71b47e105e07ea43975f4276d79aae9602bf03967145d8f36",
+  "derived/waiting.json": "0ccaf31af9d735b740cad88159f57b2c0b66581d4bdb8ec1b5ed16c7e152c1a9"
+ }
+}

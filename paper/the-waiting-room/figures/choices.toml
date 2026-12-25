@@ -1,0 +1,12 @@
+kind = "forest"
+print = "column"
+data = "derived/choices.json"
+title = "However it is counted, more than half were not started within 30 days"
+holds = "alt.low.v > 0.5"
+subtitle = "Share of held pull requests whose checks were not started within 30 days"
+note = "Bars are 95% intervals from 4,000 draws of whole repositories. * Not in the plan. Later pushes: with the pull requests whose first push cannot be read."
+alt = "Eleven estimates with intervals, one below the other: the share of held pull requests that were not started within a month, counted as in the plan, in seven other ways, and for repositories with few, more and many stars."
+[typed]
+"30 days" = "GitHub's limit for a held run"
+"95%" = "level of the intervals, fixed in the plan"
+"4,000 draws" = "fixed in the plan"

@@ -1,0 +1,9 @@
+kind = "waiting"
+print = "column"
+data = "derived/waiting.json"
+title = "The checks take minutes; most were not started within 30 days"
+holds = "checks.hi < 60 and never.lo > 0.5"
+subtitle = "One line is one pull request, as long as its checks were held"
+alt = "One thin line for each held pull request, from the moment its checks were held to the end of the hold, on a scale of one month. Those that were started end mostly near the left edge. Those that stayed open and unstarted run over the whole width. Those that were closed or merged first lie in between. The checks themselves are too short to be seen on this scale."
+[typed]
+"30 days" = "GitHub's limit for a held run"

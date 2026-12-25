@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Which open pull requests wait for a maintainer to start their checks?   bash held [OWNER/PROJECT]
+# Prints the day since when the newest commit is held, and the address; the longest wait first. Without a name: the project of this folder.
+# Needs GitHub's command-line tool (gh), signed in. It only reads. 15368 is the number of GitHub Actions among GitHub's apps.
+set -euo pipefail
+if [ $# -gt 0 ]; then export GH_REPO=$1; fi
+gh api graphql --paginate -F owner='{owner}' -F name='{repo}' -f query='
+  query($owner: String!, $name: String!, $endCursor: String) {
+    repository(owner: $owner, name: $name) {
+      pullRequests(states: OPEN, first: 50, after: $endCursor) {
+        pageInfo { hasNextPage endCursor }
+        nodes { url commits(last: 1) { nodes { commit {
+          checkSuites(first: 100, filterBy: {appId: 15368}) { nodes { conclusion createdAt } } } } } } } } }' \
+  --jq '.data.repository.pullRequests.nodes[]
+        | [.commits.nodes[].commit.checkSuites.nodes[] | select(.conclusion == "ACTION_REQUIRED") | .createdAt[:10]] as $held
+        | select($held | length > 0) | "\($held | min)  \(.url)"' | sort
